@@ -10,7 +10,7 @@ button{color:#113d32;background:#fff3d9;border:0;border-radius:16px;cursor:point
 nav button{min-height:76px;font-size:21px;box-shadow:0 3px #beaa80;display:flex;align-items:center;justify-content:center;gap:9px}
 nav button:before{content:'✦';color:#b4432d;font-size:16px}nav button:last-child{grid-column:span 2}
 button:active{transform:translateY(2px)}button:focus-visible,summary:focus-visible{outline:3px solid orange}
-details{margin-top:30px;font-size:15px}summary{cursor:pointer;color:#f3cb80}details p{text-align:left}
+
 dialog{background:#fff5e0;color:#133e34;border:0;border-radius:23px;padding:26px;width:min(92vw,440px);max-height:92svh;text-align:center}
 dialog::backdrop{background:#031b18de;backdrop-filter:blur(7px)}
 dialog button{background:#124a3a;color:white;width:100%;margin-top:8px}#cancel{color:#124a3a;background:#ede2cc}h2{font-size:35px}h3{color:#9e3829;margin:22px 0 10px}
@@ -34,8 +34,19 @@ dialog{color:#192940;box-shadow:inset 0 0 0 6px #fff5e0,inset 0 0 0 7px #dfb679}
 dialog::backdrop{background:#070f25dd}
 dialog:before{content:'✦　❄　✦';color:#af2939;font-size:23px}
 dialog button{background:#a42639}
-details{margin-top:24px}summary{color:#ffdb97}
+
 @media(max-height:740px){.village{max-height:106px}nav button{min-height:58px}}
+details{margin:18px 0 24px;border:1px solid #e6b874;border-radius:16px;background:#10243ef5;text-align:left;overflow:hidden;font-size:16px;line-height:1.45}
+summary{cursor:pointer;background:#ffda90;color:#192940;padding:13px 17px;font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"Развернуть ▾";font-size:14px;font-weight:500}
+details[open] summary:after{content:"Свернуть ▴"}
+details section{padding:14px 17px}
+details section+section,details footer{border-top:1px solid #ffda9040}
+details h2{color:#ffda90;font:700 18px/1.3 system-ui;letter-spacing:normal;margin:0 0 6px}
+details p{margin:0}details p+p{margin-top:7px}
+details footer{padding:14px 17px;background:#ffffff09}
+main>p{margin:0 0 14px}
 </style>
 <main><svg class="village" aria-hidden="true" viewBox="0 0 380 155" xmlns="http://www.w3.org/2000/svg"><defs>
 <g id="tree"><path fill="#0c383e" d="M0 0 -12 26 -6 25 -17 44 -10 42 -22 64 22 64 10 42 17 44 6 25 12 26Z"/><path fill="#d7eff5" d="M0 0 -12 26 -3 22 3 25 12 26ZM-6 25 -17 44 -5 40 4 43 17 44 6 25 10 36 -9 36ZM-10 42 -22 64 -6 58 7 62 22 64 10 42 12 55 -14 54Z"/></g>
@@ -43,12 +54,23 @@ details{margin-top:24px}summary{color:#ffdb97}
 <path id="star" fill="#ffdb8d" d="M0 -9 2 -2 8 0 2 2 0 9 -2 2 -8 0 -2 -2Z"/></defs>
 <circle cx="190" cy="78" r="67" fill="#ffe2a1" opacity=".09"/><circle cx="190" cy="78" r="57" fill="#ffdfa1"/>
 <path fill="#759eb8" d="M8 133Q55 81 153 102T370 130Z"/><use href="#star" transform="translate(51 59) scale(0.8)"/><use href="#star" transform="translate(103 36) scale(1)"/><use href="#star" transform="translate(265 30) scale(0.7)"/><use href="#star" transform="translate(322 63) scale(1)"/><use href="#star" transform="translate(288 57) scale(0.44)"/><use href="#star" transform="translate(78 78) scale(0.5)"/><use href="#tree" transform="translate(45 88.4) scale(0.65)" color="tree"/><use href="#home" transform="translate(78 130) scale(0.72)" color="#b6443e"/><use href="#home" transform="translate(120 132) scale(1)" color="#932e39"/><use href="#tree" transform="translate(149 74.2) scale(0.95)" color="tree"/><use href="#tree" transform="translate(230 75.2) scale(0.95)" color="tree"/><use href="#home" transform="translate(267 132) scale(0.83)" color="#d1543b"/><use href="#home" transform="translate(300 134) scale(0.61)" color="#8e293a"/><use href="#tree" transform="translate(331 83.08) scale(0.78)" color="tree"/><use href="#tree" transform="translate(190 31.760000000000005) scale(1.66)" color="tree"/><use href="#star" transform="translate(190 28) scale(1.5)" style="filter:brightness(.7)"/><circle cx="188.94633332901176" cy="62.0" r="2.7" fill="#ffd86c"/><circle cx="190.5560451766177" cy="65.6" r="2.7" fill="#ec4b40"/><circle cx="195.4218603683936" cy="69.2" r="2.7" fill="#fff5b0"/><circle cx="184.5990229206407" cy="72.8" r="2.7" fill="#ffd86c"/><circle cx="184.9341402832964" cy="76.4" r="2.7" fill="#ec4b40"/><circle cx="180.5066006258851" cy="80.0" r="2.7" fill="#fff5b0"/><circle cx="181.6092468759974" cy="83.6" r="2.7" fill="#ffd86c"/><circle cx="178.39995366094897" cy="87.2" r="2.7" fill="#ec4b40"/><circle cx="181.29915985235277" cy="90.8" r="2.7" fill="#fff5b0"/><circle cx="190.37124398058444" cy="94.4" r="2.7" fill="#ffd86c"/><circle cx="204.09739581887348" cy="98.0" r="2.7" fill="#ec4b40"/><circle cx="195.90748126097895" cy="101.6" r="2.7" fill="#fff5b0"/><circle cx="186.07852747815255" cy="105.2" r="2.7" fill="#ffd86c"/><circle cx="186.7731422370896" cy="108.80000000000001" r="2.7" fill="#ec4b40"/><circle cx="196.8320494498629" cy="112.4" r="2.7" fill="#fff5b0"/><circle cx="183.48992803077525" cy="116.0" r="2.7" fill="#ffd86c"/><circle cx="173.2969407688896" cy="119.6" r="2.7" fill="#ec4b40"/><circle cx="203.96692039187633" cy="123.2" r="2.7" fill="#fff5b0"/><circle cx="194.99638340088188" cy="126.8" r="2.7" fill="#ffd86c"/><path fill="#eef6fa" d="M4 135Q50 122 95 129T205 131T376 135Q186 159 4 135"/></svg><small>✦　Новый год · 2027　✦</small>
-<h1>Тайные миссии</h1><p>Выбери своё имя и открой карточку.</p>
-<nav></nav>
-<details><summary>Как играть?</summary>
-<p>За вечер незаметно выполни две миссии. Напрямую просить об этом нельзя.</p>
-<p>Ещё нужно, чтобы другие гости произнесли два слова и одну фразу. Не произноси их сам, не используй однокоренные слова и не давай прямых определений. Формы слов и небольшие изменения фразы засчитываются.</p>
-<p>Карточку держи в секрете. В конце попробуем угадать чужие задания и расскажем, как всё получилось. Без баллов и победителей.</p></details></main>
+<h1>Тайные миссии</h1>
+<details open>
+<summary>Правила игры</summary>
+<section>
+<h2>Тайная миссия</h2>
+<p>За вечер незаметно выполни два задания. Вплетай их в обычный разговор. Напрямую просить кого-то выполнить задание нельзя.</p>
+</section>
+<section>
+<h2>Коллекционер слов</h2>
+<p>Подведи разговор к тому, чтобы другие гости сами произнесли <b>два слова и одну фразу</b> из твоей карточки.</p>
+<p>Не произноси их сам, не используй однокоренные слова и не давай прямых определений. Просить прочитать или повторить тоже нельзя.</p>
+<p>Слова засчитываются в любой форме. Фразу можно немного изменить, если смысл сохраняется.</p>
+</section>
+<footer><b>Карточку никому не показывай.</b> В конце вечера попробуем угадать чужие миссии, а потом раскроем карточки и расскажем, кто как всё провернул. Играем без баллов и соревнования.</footer>
+</details>
+<p>Выбери своё имя и открой карточку.</p>
+<nav></nav></main>
 <dialog id="ask" aria-labelledby="question"><h2 id="question"></h2>Чужие карточки смотреть нельзя!<p></p><button id="yes">Да, это я</button><button autofocus id="cancel">Назад</button></dialog>
 <dialog id="card" aria-labelledby="owner"><h2 id="owner"></h2><h3>Тайные миссии</h3><ol><li></li><li></li></ol><hr><h3>Коллекционер слов</h3><strong></strong><p id="phrase"></p><button id="hide">Скрыть карточку</button></dialog>
 <script>
