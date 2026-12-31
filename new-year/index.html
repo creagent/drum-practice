@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101e37">
+<title>Тайные миссии · 2027</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#165241,transparent 70%),#101e37;color:#fff4db;font:17px/1.45 system-ui,sans-serif;min-height:100svh;display:grid;place-items:center}
+main{width:min(100%,490px);padding:30px 22px;text-align:center}small,h3{font:bold 12px system-ui;letter-spacing:2px;text-transform:uppercase;color:#f3cb80}
+h1,h2{font:normal clamp(38px,10vw,52px)/1.08 Georgia,serif;letter-spacing:-1.6px;margin:12px 0}
+p{margin:10px 0 23px}nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{color:#113d32;background:#fff3d9;border:0;border-radius:16px;cursor:pointer;font:600 19px system-ui;min-height:56px;padding:12px;touch-action:manipulation}
+nav button{min-height:76px;font-size:21px;box-shadow:0 3px #beaa80;display:flex;align-items:center;justify-content:center;gap:9px}
+nav button:before{content:'✦';color:#b4432d;font-size:16px}nav button:last-child{grid-column:span 2}
+button:active{transform:translateY(2px)}button:focus-visible,summary:focus-visible{outline:3px solid orange}
+details{margin-top:30px;font-size:15px}summary{cursor:pointer;color:#f3cb80}details p{text-align:left}
+dialog{background:#fff5e0;color:#133e34;border:0;border-radius:23px;padding:26px;width:min(92vw,440px);max-height:92svh;text-align:center}
+dialog::backdrop{background:#031b18de;backdrop-filter:blur(7px)}
+dialog button{background:#124a3a;color:white;width:100%;margin-top:8px}#cancel{color:#124a3a;background:#ede2cc}h2{font-size:35px}h3{color:#9e3829;margin:22px 0 10px}
+ol{text-align:left;padding-left:23px}li{padding-left:4px;margin:12px 0}li::marker{font-weight:bold;color:#a33c29}
+strong{font: bold 20px Georgia,serif}#phrase{font:italic 21px Georgia;margin:14px 0}hr{border:0;border-top:1px dashed #c5b794}
+
+body{background:radial-gradient(ellipse at 50% 20%,#234967,#101e37 64%,#101930);color:#fff7e6;overflow-x:hidden}
+body:before,body:after{content:'';position:fixed;inset:-240px 0 0;pointer-events:none;background-image:radial-gradient(circle at 23px 34px,#fff9 1px,transparent 1.6px),radial-gradient(circle at 88px 101px,#fff5 1.5px,transparent 2px),radial-gradient(circle at 141px 171px,#fffc 1px,transparent 1.5px);background-size:169px 240px;animation:snow 24s linear infinite}
+body:after{opacity:.52;background-position:55px 116px;animation-duration:39s}
+@keyframes snow{to{transform:translateY(240px)}}
+@media(prefers-reduced-motion:reduce){body:before,body:after{animation:none}}
+main{position:relative;z-index:1;padding:12px 20px 28px}
+.village{display:block;width:100%;margin:auto auto 12px;max-height:180px}
+h1{font-size:clamp(35px,10.6vw,51px);margin:7px 0}main>p{font-size:16px;margin:9px 0 22px;color:#dce7f1}
+small{color:#ffda90;letter-spacing:3px}
+nav{gap:14px}
+nav button{min-height:68px;border-radius:13px;background:#fff3dd;color:#202942;box-shadow:0 3px #dca35b,0 6px 12px #07092144,inset 0 0 0 4px #fff3dd,inset 0 0 0 5px #ebc991;gap:8px;font-size:clamp(17px,5vw,21px)}
+nav button:before{content:none}
+nav svg{width:24px;height:30px}
+nav button:last-child{background:#a42639;color:#fff4db;box-shadow:0 3px #6b202f,inset 0 0 0 4px #a42639,inset 0 0 0 5px #e99575}
+dialog{color:#192940;box-shadow:inset 0 0 0 6px #fff5e0,inset 0 0 0 7px #dfb679}
+dialog::backdrop{background:#070f25dd}
+dialog:before{content:'✦　❄　✦';color:#af2939;font-size:23px}
+dialog button{background:#a42639}
+details{margin-top:24px}summary{color:#ffdb97}
+@media(max-height:740px){.village{max-height:106px}nav button{min-height:58px}}
+</style>
+<main><svg class="village" aria-hidden="true" viewBox="0 0 380 155" xmlns="http://www.w3.org/2000/svg"><defs>
+<g id="tree"><path fill="#0c383e" d="M0 0 -12 26 -6 25 -17 44 -10 42 -22 64 22 64 10 42 17 44 6 25 12 26Z"/><path fill="#d7eff5" d="M0 0 -12 26 -3 22 3 25 12 26ZM-6 25 -17 44 -5 40 4 43 17 44 6 25 10 36 -9 36ZM-10 42 -22 64 -6 58 7 62 22 64 10 42 12 55 -14 54Z"/></g>
+<g id="home"><path fill="currentColor" d="M-23 0 V-37 L0 -60 23 -37 V0Z"/><path stroke="#fff9ed" stroke-width="7" stroke-linecap="round" fill="none" d="M-27 -35 0 -62 27 -35"/><path fill="#ffd47f" d="M-16 -29h10v13h-10zM6 -29h10v13H6zM-4 -46h8v8h-8z"/><path stroke="#824435" d="M-11 -29v13M11 -29v13M-16 -23h32"/></g>
+<path id="star" fill="#ffdb8d" d="M0 -9 2 -2 8 0 2 2 0 9 -2 2 -8 0 -2 -2Z"/></defs>
+<circle cx="190" cy="78" r="67" fill="#ffe2a1" opacity=".09"/><circle cx="190" cy="78" r="57" fill="#ffdfa1"/>
+<path fill="#759eb8" d="M8 133Q55 81 153 102T370 130Z"/><use href="#star" transform="translate(51 59) scale(0.8)"/><use href="#star" transform="translate(103 36) scale(1)"/><use href="#star" transform="translate(265 30) scale(0.7)"/><use href="#star" transform="translate(322 63) scale(1)"/><use href="#star" transform="translate(288 57) scale(0.44)"/><use href="#star" transform="translate(78 78) scale(0.5)"/><use href="#tree" transform="translate(45 88.4) scale(0.65)" color="tree"/><use href="#home" transform="translate(78 130) scale(0.72)" color="#b6443e"/><use href="#home" transform="translate(120 132) scale(1)" color="#932e39"/><use href="#tree" transform="translate(149 74.2) scale(0.95)" color="tree"/><use href="#tree" transform="translate(230 75.2) scale(0.95)" color="tree"/><use href="#home" transform="translate(267 132) scale(0.83)" color="#d1543b"/><use href="#home" transform="translate(300 134) scale(0.61)" color="#8e293a"/><use href="#tree" transform="translate(331 83.08) scale(0.78)" color="tree"/><use href="#tree" transform="translate(190 31.760000000000005) scale(1.66)" color="tree"/><use href="#star" transform="translate(190 28) scale(1.5)" style="filter:brightness(.7)"/><circle cx="188.94633332901176" cy="62.0" r="2.7" fill="#ffd86c"/><circle cx="190.5560451766177" cy="65.6" r="2.7" fill="#ec4b40"/><circle cx="195.4218603683936" cy="69.2" r="2.7" fill="#fff5b0"/><circle cx="184.5990229206407" cy="72.8" r="2.7" fill="#ffd86c"/><circle cx="184.9341402832964" cy="76.4" r="2.7" fill="#ec4b40"/><circle cx="180.5066006258851" cy="80.0" r="2.7" fill="#fff5b0"/><circle cx="181.6092468759974" cy="83.6" r="2.7" fill="#ffd86c"/><circle cx="178.39995366094897" cy="87.2" r="2.7" fill="#ec4b40"/><circle cx="181.29915985235277" cy="90.8" r="2.7" fill="#fff5b0"/><circle cx="190.37124398058444" cy="94.4" r="2.7" fill="#ffd86c"/><circle cx="204.09739581887348" cy="98.0" r="2.7" fill="#ec4b40"/><circle cx="195.90748126097895" cy="101.6" r="2.7" fill="#fff5b0"/><circle cx="186.07852747815255" cy="105.2" r="2.7" fill="#ffd86c"/><circle cx="186.7731422370896" cy="108.80000000000001" r="2.7" fill="#ec4b40"/><circle cx="196.8320494498629" cy="112.4" r="2.7" fill="#fff5b0"/><circle cx="183.48992803077525" cy="116.0" r="2.7" fill="#ffd86c"/><circle cx="173.2969407688896" cy="119.6" r="2.7" fill="#ec4b40"/><circle cx="203.96692039187633" cy="123.2" r="2.7" fill="#fff5b0"/><circle cx="194.99638340088188" cy="126.8" r="2.7" fill="#ffd86c"/><path fill="#eef6fa" d="M4 135Q50 122 95 129T205 131T376 135Q186 159 4 135"/></svg><small>✦　Новый год · 2027　✦</small>
+<h1>Тайные миссии</h1><p>Выбери своё имя и открой карточку.</p>
+<nav></nav>
+<details><summary>Как играть?</summary>
+<p>За вечер незаметно выполни две миссии. Напрямую просить об этом нельзя.</p>
+<p>Ещё нужно, чтобы другие гости произнесли два слова и одну фразу. Не произноси их сам, не используй однокоренные слова и не давай прямых определений. Формы слов и небольшие изменения фразы засчитываются.</p>
+<p>Карточку держи в секрете. В конце попробуем угадать чужие задания и расскажем, как всё получилось. Без баллов и победителей.</p></details></main>
+<dialog id="ask" aria-labelledby="question"><h2 id="question"></h2>Чужие карточки смотреть нельзя!<p></p><button id="yes">Да, это я</button><button autofocus id="cancel">Назад</button></dialog>
+<dialog id="card" aria-labelledby="owner"><h2 id="owner"></h2><h3>Тайные миссии</h3><ol><li></li><li></li></ol><hr><h3>Коллекционер слов</h3><strong></strong><p id="phrase"></p><button id="hide">Скрыть карточку</button></dialog>
+<script>
+const cards=["WyLQlNC+0LHQtdC50YHRjywg0YfRgtC+0LHRiyDQutGC0L4t0L3QuNCx0YPQtNGMINC90LDRiNGR0Lsg0LIg0LjQvdGC0LXRgNC90LXRgtC1INGG0LXQvdGDINGH0LXQs9C+LdC90LjQsdGD0LTRjCDQvdC10L7QttC40LTQsNC90L3QvtCz0L4uIiwgItCU0L7QsdC10LnRgdGPLCDRh9GC0L7QsdGLINC60YLQvi3QvdC40LHRg9C00Ywg0L3QsNGI0ZHQuyDQuCDQv9C+0LrQsNC30LDQuyDRgdCy0L7RjiDRgdCw0LzRg9GOINGB0YLQsNGA0YPRjiDQtNC+0YHRgtGD0L/QvdGD0Y4g0LfQsNC/0LjRgdGMINC40LPRgNGLINC90LAg0LjQvdGB0YLRgNGD0LzQtdC90YLQtSDQuNC70Lgg0L/QtdC90LjRjy4iLCAi0JHQsNGC0LDRgNC10LnQutCwIiwgItCa0LDQt9C40L3QviIsICLQrdGC0L4g0LHRi9C70L4g0LXRidGRINC00L4g0LrQvtCy0LjQtNCwIl0=", "WyLQlNC+0LHQtdC50YHRjywg0YfRgtC+0LHRiyDQutGC0L4t0L3QuNCx0YPQtNGMINCy0L7RgdC/0L7Qu9GM0LfQvtCy0LDQu9GB0Y8g0LrQsNC70YzQutGD0LvRj9GC0L7RgNC+0Lwg0L3QsCDRgtC10LvQtdGE0L7QvdC1LiIsICLQlNC+0LHQtdC50YHRjywg0YfRgtC+0LHRiyDQutGC0L4t0L3QuNCx0YPQtNGMINC40LfQvNC10YDQuNC7INC/0YDQtdC00LzQtdGCINCyINC60LLQsNGA0YLQuNGA0LUuINCf0L7QtNC+0LnQtNGD0YIg0LTQsNC20LUg0L/QvtC00YDRg9GH0L3Ri9C1INGB0YDQtdC00YHRgtCy0LAuIiwgItCi0LDQutGB0LgiLCAi0JrRgNGD0LDRgdGB0LDQvSIsICLQryDQstC+0L7QsdGJ0LUg0L3QtSDQvtCxINGN0YLQvtC8Il0=", "WyLQlNC+0LHQtdC50YHRjywg0YfRgtC+0LHRiyDQutGC0L4t0L3QuNCx0YPQtNGMINC/0YDQvtCy0LXRgNC40Lsg0LIg0LjQvdGC0LXRgNC90LXRgtC1INGD0LTQsNGA0LXQvdC40LUg0LIg0YHQu9C+0LLQtS4iLCAi0J/RgNC40LTRg9C80LDQuSDQvNC40YHRgdC40Y4g0Lgg0YPQsdC10LTQuCDQutC+0LPQvi3QvdC40LHRg9C00YwsINGH0YLQviDQtdGRINCy0YvQv9C+0LvQvdGP0LXRgiDQtNGA0YPQs9C+0Lkg0LPQvtGB0YLRjC4iLCAi0KHQvtGB0LXQtNC4IiwgItCQ0LTQstC+0LrQsNGCIiwgItCvINCx0Ysg0LfQsCDRgtCw0LrQuNC1INC00LXQvdGM0LPQuOKApiJd", "WyLQlNC+0LHQtdC50YHRjywg0YfRgtC+0LHRiyDQutGC0L4t0L3QuNCx0YPQtNGMINC+0YLQutGA0YvQuyDQvNC10YLRgNC+0L3QvtC8INC90LAg0YLQtdC70LXRhNC+0L3QtS4iLCAi0JTQvtCx0LXQudGB0Y8sINGH0YLQvtCx0Ysg0YLRgNC4INGH0LXQu9C+0LLQtdC60LAg0L7QtNC90L7QstGA0LXQvNC10L3QvdC+INCy0YHRgtCw0LvQuCDQuNC3LdC30LAg0YHRgtC+0LvQsC4g0KLQvtGB0YLRiywg0LrRg9GA0LDQvdGC0Ysg0Lgg0L7QsdGJ0LjQtSDQuNCz0YDRiyDQvdC1INGB0YfQuNGC0LDRjtGC0YHRjy4iLCAi0J7RgtC/0YPRgdC6IiwgItCi0YDQsNC60YLQvtGAIiwgItCi0LXRhdC90LjRh9C10YHQutC4INGC0Ysg0L/RgNCw0LIiXQ==", "WyLQn9GD0YHRgtGMINC60YLQvi3QvdC40LHRg9C00Ywg0L3QsNGA0LjRgdGD0LXRgiDRgdGF0LXQvNGDINC90LAg0LHRg9C80LDQs9C1INC40LvQuCDRgtC10LvQtdGE0L7QvdC1LCDRh9GC0L7QsdGLINGH0YLQvi3RgtC+INGC0LXQsdC1INC+0LHRitGP0YHQvdC40YLRjC4iLCAi0J/QvtC70YPRh9C4INC+0YIg0LTQstGD0YUg0YfQtdC70L7QstC10Log0L/RgNC+0YLQuNCy0L7Qv9C+0LvQvtC20L3Ri9C1INGB0L7QstC10YLRiyDQv9C+INC+0LTQvdC+0LzRgyDQuCDRgtC+0LzRgyDQttC1INC20LjQt9C90LXQvdC90L7QvNGDINCy0L7Qv9GA0L7RgdGDLiIsICLQkdCw0LvQutC+0L0iLCAi0KHRgtC+0LzQsNGC0L7Qu9C+0LMiLCAi0KMg0LzQtdC90Y8g0LXRgdGC0Ywg0LfQvdCw0LrQvtC80YvQuSJd", "WyLQlNC+0LHQtdC50YHRjywg0YfRgtC+0LHRiyDQutGC0L4t0L3QuNCx0YPQtNGMINC90LDRh9Cw0Lsg0L7QsdGK0Y/RgdC90Y/RgtGMINGC0LXQsdC1INC80YPQt9GL0LrQsNC70YzQvdGL0Lkg0YLQtdGA0LzQuNC9LCDQutC+0YLQvtGA0YvQuSDRgtGLINC/0YDQtdC60YDQsNGB0L3QviDQt9C90LDQtdGI0YwuIiwgItCS0LLQtdC00Lgg0LIg0YDQsNC30LPQvtCy0L7RgCDQstGL0LTRg9C80LDQvdC90L7QtSDRgdC70L7QstC+INGC0LDQuiwg0YfRgtC+0LHRiyDQutGC0L4t0L3QuNCx0YPQtNGMINC/0L7RgtC+0Lwg0YHQsNC8INC10LPQviDRg9C/0L7RgtGA0LXQsdC40LsuIiwgItCn0LXQvNC+0LTQsNC9IiwgItCQ0LrQstCw0YDQuNGD0LwiLCAi0KHQvNC+0YLRgNGPINGBINGH0LXQvCDRgdGA0LDQstC90LjQstCw0YLRjCJd", "WyLQotGA0LjQttC00Ysg0LIg0YDQsNC30L3Ri9GFINGA0LDQt9Cz0L7QstC+0YDQsNGFINGB0L7RiNC70LjRgdGMINC90LAg0L7QtNC90L7Qs9C+INC4INGC0L7Qs9C+INC20LUg0LLRi9C80YvRiNC70LXQvdC90L7Qs9C+INC30L3QsNC60L7QvNC+0LPQvi4iLCAi0KHQtNC10LvQsNC5INGC0LDQuiwg0YfRgtC+0LHRiyDQutGC0L4t0L3QuNCx0YPQtNGMINC90LDRh9Cw0Lsg0LfQsNGJ0LjRidCw0YLRjCDRgtC10LHRjywg0LrQvtCz0LTQsCDRgtC10LHRjyDQt9Cw0L/QvtC00L7Qt9GA0Y/RgiDQsiDQstGL0L/QvtC70L3QtdC90LjQuCDQvNC40YHRgdC40LguIiwgItCU0L7RgdGC0LDQstC60LAiLCAi0JzQvtC90LDRgdGC0YvRgNGMIiwgItCt0YLQviDQvdCw0LTQviDQsdGL0LvQviDQt9Cw0L/QuNGB0LDRgtGMIl0="];
+const el=s=>document.querySelector(s),ask=el('#ask'),card=el('#card');
+let selected;
+'Антон Альбина Гоша Оля Сережа Аня Артур'.split(' ').forEach((name,i)=>{
+ const b=document.createElement('button');b.textContent=name;
+ const color=['#ae263a','#126054','#d99c36','#ae263a','#126054','#ac3148','#efc06e'][i];
+ b.insertAdjacentHTML('afterbegin','<svg aria-hidden="true" viewBox="0 0 24 30"><path d="M12 0v7" stroke="'+color+'"/><rect x="9" y="5" width="6" height="6" rx="1" fill="#c59a52"/><circle cx="12" cy="18" r="10" fill="'+color+'"/><path d="'+['M3 16l4 4 5-5 5 5 4-4','M12 11v14M6 15l12 6M6 21l12-6','M3 15h18M3 21h18'][i%3]+'" stroke="#fff6de" stroke-width="1.6" fill="none"/></svg>');
+ b.onclick=()=>{selected=i;el('#question').textContent='Ты точно '+name+'?';ask.showModal()};
+ el('nav').append(b)
+});
+el('#cancel').onclick=()=>ask.close();
+el('#yes').onclick=()=>{
+ ask.close();
+ const [a,b,x,y,z]=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(cards[selected]),c=>c.charCodeAt(0))));
+ el('#owner').textContent=el('nav').children[selected].textContent;
+ el('li').textContent=a;el('li+li').textContent=b;el('strong').textContent=x+' · '+y;el('#phrase').textContent='«'+z+'»';
+ card.showModal();card.scrollTop=0
+};
+el('#hide').onclick=()=>card.close();
+card.onclose=()=>card.querySelectorAll('li,strong,#phrase,#owner').forEach(e=>e.textContent='');
+function conceal(){card.close();ask.close()}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)conceal()});window.addEventListener('pagehide',conceal)
+</script></html>
